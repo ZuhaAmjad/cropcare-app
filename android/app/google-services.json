@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "237173356092",
+    "project_id": "cropcare-63d5d",
+    "storage_bucket": "cropcare-63d5d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:237173356092:android:e138c45f9b480253303539",
+        "android_client_info": {
+          "package_name": "com.example.cropcare_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDowPfM1-y36Eu-GBtbhYT-KKrjitwK9K8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
